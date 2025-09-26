@@ -1,0 +1,40 @@
+{
+  "name": "crk-bmi-tracker-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "setup": "node scripts/setup.js",
+    "setup:full": "node scripts/setup-with-percentiles.js",
+    "seed:percentiles": "node scripts/seed-percentiles.js",
+    "test": "node scripts/test-api.js",
+    "test:api": "node scripts/test-api.js"
+  },
+  "keywords": [
+    "bmi",
+    "tracker",
+    "health",
+    "fitness"
+  ],
+  "author": "CRK",
+  "license": "ISC",
+  "description": "Backend API for CRK BMI Tracker application",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.6.5",
+    "nodemailer": "^6.10.1"
+  },
+  "devDependencies": {
+    "axios": "^1.6.2",
+    "nodemon": "^3.0.2"
+  }
+}
